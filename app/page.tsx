@@ -290,7 +290,7 @@ export default function Home() {
       if (cancelled || !mainRef.current) return;
       gsap.registerPlugin(ScrollTrigger);
       const Lenis = LenisModule.default;
-      const lenis = new Lenis({ lerp: 0.085, smoothWheel: true, smoothTouch: false });
+     const lenis = new Lenis({ lerp: 0.085, smoothWheel: true });
       const onAnchor = (event: MouseEvent) => {
         const target = (event.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="#"]');
         if (!target) return;
